@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Cửa hàng Đơn giản</title>
+        <link rel="stylesheet" href="./btvn07.css">
+    </head>
+
+    <body>
+
+        <h1>Cửa hàng Đơn giản</h1>
+
+        <div class="container">
+
+            <div class="products">
+
+                <h2>Sản phẩm</h2>
+
+                <div class="product-grid">
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/42/303891/samsung-galaxy-a54-5g-256gb-xanh-1-750x500.jpg">
+                        <h3>Điện thoại Samsung Galaxy A54</h3>
+                        <p class="price">7.490.000đ</p>
+                        <button
+                            onclick="addToCart('Samsung Galaxy A54',7490000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/44/292562/dell-inspiron-3520-i5-1235u-71027046-thumb-600x600.jpg">
+                        <h3>Laptop Dell Inspiron 15</h3>
+                        <p class="price">15.990.000đ</p>
+                        <button
+                            onclick="addToCart('Laptop Dell Inspiron 15',15990000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/54/223067/airpods-pro-2-2022-thumb-600x600.jpg">
+                        <h3>Tai nghe AirPods Pro</h3>
+                        <p class="price">4.990.000đ</p>
+                        <button onclick="addToCart('AirPods Pro',4990000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/7077/315976/apple-watch-series-9-gps-41mm-thumb-600x600.jpg">
+                        <h3>Đồng hồ thông minh Apple Watch</h3>
+                        <p class="price">8.990.000đ</p>
+                        <button onclick="addToCart('Apple Watch',8990000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/40/199239/canon-eos-m50-15-45mm-den-thumb-600x600.jpg">
+                        <h3>Máy ảnh Canon EOS M50</h3>
+                        <p class="price">12.490.000đ</p>
+                        <button
+                            onclick="addToCart('Canon EOS M50',12490000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/2162/262019/jbl-flip-5-thumb-600x600.jpg">
+                        <h3>Loa Bluetooth JBL Flip 5</h3>
+                        <p class="price">2.190.000đ</p>
+                        <button onclick="addToCart('JBL Flip 5',2190000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/86/229731/logitech-g-pro-gaming-keyboard-thumb-600x600.jpg">
+                        <h3>Bàn phím cơ Logitech G Pro</h3>
+                        <p class="price">2.490.000đ</p>
+                        <button
+                            onclick="addToCart('Logitech G Pro Keyboard',2490000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                    <div class="card">
+                        <img
+                            src="https://cdn.tgdd.vn/Products/Images/86/231146/logitech-mx-master-3-thumb-600x600.jpg">
+                        <h3>Chuột không dây Logitech MX Master</h3>
+                        <p class="price">1.890.000đ</p>
+                        <button
+                            onclick="addToCart('Logitech MX Master',1890000)">Thêm
+                            vào giỏ hàng</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="cart">
+
+                <h2>Giỏ hàng</h2>
+
+                <div id="cartList">
+                    <p>Giỏ hàng trống</p>
+                </div>
+
+                <h3>Tổng: <span id="total">0</span>đ</h3>
+
+                <button class="checkout" onclick="checkout()">Thanh
+                    toán</button>
+
+            </div>
+
+        </div>
+
+        <script src="./btvn07.js"></script>
+
+    </body>
+</html>
